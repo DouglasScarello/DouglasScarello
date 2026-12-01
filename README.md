@@ -15,12 +15,14 @@
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </p>
 
 **🗄️ Infraestrutura e Dados**
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/NetworkX-blue?style=for-the-badge" alt="NetworkX"/>
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
@@ -53,6 +55,7 @@ Documento o que funciona **e o que não funciona** — se um módulo não foi va
 
 | Projeto | O que é | Estado verificável |
 |---|---|---|
+| **[gov-analise](https://github.com/DouglasScarello/gov-analise)** | Plataforma de dados públicos brasileiros: coleta, limpa e cruza **11 fontes oficiais** (Câmara, Senado, TSE, Bacen, SICONFI, IBGE, CNJ DataJud, PNCP, Portal da Transparência) num warehouse DuckDB, servido por API FastAPI e consumido por frontend Next.js. | 9.755 linhas, 172 arquivos — o maior do portfólio. **Sem suíte de testes automatizados**, e o pipeline precisa de uma coleta longa antes de rodar: `data/` é gitignored porque um dos arquivos passa de 200 MB. |
 | **[voz-civica](https://github.com/DouglasScarello/voz-civica)** | Assistente de voz de mão dupla, 100% local: escuta, transcreve, responde com LLM local e fala. Silero VAD + faster-whisper + Ollama + Piper. | **18/18 testes passando.** README traz tabela *Implementado × Validado* marcando o que ainda não foi testado com microfone real. |
 | **[AeroGraph](https://github.com/DouglasScarello/AeroGraph)** | Motor de navegação aérea global: 3.224 aeroportos e 36.826 rotas num `DiGraph` em memória, menor caminho via Dijkstra e alternativas via Yen. | **13/13 testes passando.** `benchmark.py` reproduz os números do README (~9 ms Dijkstra, ~66 ms Yen K=3). Pesos tarifários são sintetizados — declarado no README. |
 | **[BlackChannel](https://github.com/DouglasScarello/BlackChannel)** | Protocolo experimental de onion routing em Rust: identidade de chave dupla, mix-network assíncrona em Tokio, padding adaptativo. | **7/7 testes passando** (`cargo test`). PoC acadêmica, sem auditoria externa. |
