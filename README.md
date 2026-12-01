@@ -1,5 +1,5 @@
 <h1 align="center">Olá, eu sou o Douglas Scarello 👋</h1>
-<p align="center">Engenheiro de Software Full Stack | Especialista em Python, Automação e Web3</p>
+<p align="center">Engenheiro de Software | Python, Backend, Computer Vision</p>
 
 <p align="center">
 
@@ -16,24 +16,23 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/FastAPI-05998B?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </p>
 
 **🗄️ Infraestrutura e Dados**
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/DuckDB-FCC624?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
 </p>
 
-**🌐 Especialidades (Web3 & AI)**
+**🤖 Especialidades**
 <p align="left">
-  <img src="https://img.shields.io/badge/Web3-3C3C3D?style=for-the-badge&logo=web3.dot.js&logoColor=white" alt="Web3"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-5C2D91?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/Blockchain-2F0C4E?style=for-the-badge&logo=blockchain.com&logoColor=white" alt="Blockchain"/>
+  <img src="https://img.shields.io/badge/Cryptography-black?style=for-the-badge" alt="Cryptography"/>
 </p>
 
 ---
@@ -44,24 +43,25 @@
 
 ### 👨‍💻 Sobre Mim
 
-Sou um **Engenheiro de Software Full Stack** focado em eficiência e escalabilidade. Especializo-me na construção de soluções robustas integrando **Django, FastAPI, Docker e LLMs locais (Ollama)**. 
+Engenheiro de Software com foco em **Python, Backend e Computer Vision**. Construo sistemas robustos, escaláveis e mantíveis. Especialista em **Django, FastAPI, Docker** e modelos de IA local (Ollama).
 
-Com base em uma trajetória sólida, combino visão de infraestrutura com arquitetura de sistemas moderna para entregar software de alta performance. Sou entusiasta do ecossistema Open Source e usuário avançado de distribuições **Arch (Manjaro)** e **Debian**.
+Valorizo clareza no código, testes reais, e documentação honesta sobre o que funciona e o que não. Sou usuário avançado de **Arch (Manjaro)** e entusiasta do Open Source.
 
-* 🐍 **Backend:** Especialista em Python (Django, FastAPI, Flask) com foco em Clean Code e APIs REST.
-* 🌐 **Web3:** Experiência na implementação de soluções de criptomoedas e integração de tecnologias descentralizadas.
-* 🤖 **IA:** Integração de modelos de linguagem locais em fluxos de trabalho inteligentes.
-* ⚙️ **Infra & DevOps:** Infraestrutura como Código (IaC), Docker, Bash Scripting e CI/CD.
+* 🐍 **Backend:** Python com Clean Code, APIs REST, migrações versionadas, testes que você roda de verdade.
+* 👁️ **Computer Vision:** Detecção de objetos em tempo real, re-identificação, VAD e síntese de voz local.
+* 🤖 **IA Local:** Integração com Ollama, Whisper, Silero, Piper — zero dependência de API paga.
+* 🔐 **Criptografia:** Rust + Dalek (X25519, Ed25519), mix-networks, protocolos de onion routing.
+* ⚙️ **Infra:** Docker, CI/CD, migrações de banco com Alembic, bash scripting avançado.
 * 📍 **Localização:** Florianópolis, SC - Brasil.
 
 --- 
 
-### 💼 Experiência de Destaque
+### 💼 Projetos Públicos Relevantes
 
-* **ForgeBot (2025):** Desenvolvimento de bots e sistemas de automação escaláveis usando FastAPI e Django.
-* **Website Central (2023 - 2024):** Implementação de soluções Web3 e conexões de pagamentos descentralizados com Vue.js e PostgreSQL.
-* **CryptoFuse.net (2023):** Arquitetura integral de uma plataforma de exchange de criptomoedas, do banco de dados ao deploy.
-* **Fábrica de Balões (2019 - 2023):** Gestão técnica de integrações de API de ERP (Bling) e automação de fluxos logísticos.
+* **[voz-civica](https://github.com/DouglasScarello/voz-civica):** Assistente de voz local 100% offline (Silero VAD + faster-whisper + Ollama + Piper). Marco 1 funcional, honestamente documentado com testes.
+* **[AeroGraph](https://github.com/DouglasScarello/AeroGraph):** Global Flight Navigation Engine — 3.224 aeroportos em grafo DiGraph, Dijkstra + Yen K-shortest paths com benchmarks reproduzíveis.
+* **[BlackChannel](https://github.com/DouglasScarello/BlackChannel):** Protocolo onion routing em Rust — X25519, Ed25519, mix-networks, 7/7 testes passando.
+* **[gerenciador-projetos](https://github.com/DouglasScarello/gerenciador-projetos):** Kanban com autenticação — API Node.js estruturada (`routes → services → repositories`), bcrypt, rate-limit, testes passando.
 ---
 ### 🗣️ Idiomas
 
@@ -79,9 +79,6 @@ Com base em uma trajetória sólida, combino visão de infraestrutura com arquit
   </a>
   <a href="mailto:dog.douglas10009@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://wa.me/5548988549237">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
 </div>
 
