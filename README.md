@@ -13,7 +13,7 @@
 **🚀 Frameworks**
 <p align="left">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 </p>
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/NetworkX-blue?style=for-the-badge" alt="NetworkX"/>
-  <img src="https://img.shields.io/badge/Alembic-red?style=for-the-badge" alt="Alembic"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
 </p>
 
 **🤖 Especialidades**
@@ -41,7 +41,7 @@ Engenheiro de Software com foco em **Python e backend**. Gosto de problema que t
 
 Documento o que funciona **e o que não funciona** — se um módulo não foi validado em condição real, está escrito no README que não foi. Usuário de **Arch (Manjaro)**, entusiasta de Open Source.
 
-* 🐍 **Backend:** APIs REST com FastAPI e Django, camadas separadas (`routes → services → repositories`), migrações versionadas (Alembic, runner SQL próprio), autenticação com bcrypt + JWT.
+* 🐍 **Backend:** APIs REST com FastAPI e Express, camadas separadas (`routes → services → repositories`), migrações SQL versionadas com runner próprio, autenticação com bcrypt + JWT em cookie `httpOnly`.
 * 🤖 **IA Local:** Pipelines 100% offline, sem API paga — Silero VAD, faster-whisper, Ollama, Piper.
 * 🔐 **Criptografia:** Rust com as crates Dalek (X25519, Ed25519), ChaCha20-Poly1305, onion routing e mix-networks.
 * 📐 **Algoritmos:** Dijkstra e K-caminhos mínimos (Yen) sobre grafos de dezenas de milhares de arestas, com benchmark reproduzível.
