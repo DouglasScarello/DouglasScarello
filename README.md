@@ -37,18 +37,6 @@
 
 ---
 
-### 🗂️ Projetos Públicos
-
-| Projeto | O que é | Estado verificável |
-|---|---|---|
-| **[gov-analise](https://github.com/DouglasScarello/gov-analise)** | Plataforma de dados públicos brasileiros: coleta, limpa e cruza **11 fontes oficiais** (Câmara, Senado, TSE, Bacen, SICONFI, IBGE, CNJ DataJud, PNCP, Portal da Transparência) num warehouse DuckDB, servido por API FastAPI e consumido por frontend Next.js. | 9.755 linhas, 172 arquivos — o maior do portfólio. **Sem suíte de testes automatizados**, e o pipeline precisa de uma coleta longa antes de rodar: `data/` é gitignored porque um dos arquivos passa de 200 MB. |
-| **[voz-civica](https://github.com/DouglasScarello/voz-civica)** | Assistente de voz de mão dupla, 100% local: escuta, transcreve, responde com LLM local e fala. Silero VAD + faster-whisper + Ollama + Piper. | **18/18 testes passando.** README traz tabela *Implementado × Validado* marcando o que ainda não foi testado com microfone real. |
-| **[AeroGraph](https://github.com/DouglasScarello/AeroGraph)** | Motor de navegação aérea global: 3.224 aeroportos e 36.826 rotas num `DiGraph` em memória, menor caminho via Dijkstra e alternativas via Yen. | **13/13 testes passando.** `benchmark.py` reproduz os números do README (~9 ms Dijkstra, ~66 ms Yen K=3). Pesos tarifários são sintetizados — declarado no README. |
-| **[BlackChannel](https://github.com/DouglasScarello/BlackChannel)** | Protocolo experimental de onion routing em Rust: identidade de chave dupla, mix-network assíncrona em Tokio, padding adaptativo. | **7/7 testes passando** (`cargo test`). PoC acadêmica, sem auditoria externa. |
-| **[gerenciador-projetos](https://github.com/DouglasScarello/gerenciador-projetos)** | Kanban com autenticação: Node.js + Express + PostgreSQL e cliente React. | **9/9 testes passando.** bcrypt, rate-limit no login, cookie `httpOnly`+`sameSite=strict`, migration runner versionado. |
-
----
-
 ### 💼 Experiência de Destaque
 
 * **ForgeBot (2025):** Desenvolvimento de bots e sistemas de automação escaláveis usando FastAPI e Django.
