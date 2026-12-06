@@ -37,20 +37,6 @@
 
 ---
 
-### 👨‍💻 Sobre Mim
-
-Engenheiro de Software com foco em **Python e backend**. Gosto de problema que tem resposta verificável: algoritmo que você mede, pipeline que você roda de novo e dá o mesmo número, teste que falha quando devia falhar.
-
-Documento o que funciona **e o que não funciona** — se um módulo não foi validado em condição real, está escrito no README que não foi. Usuário de **Arch (Manjaro)**, entusiasta de Open Source.
-
-* 🐍 **Backend:** APIs REST com FastAPI e Express, camadas separadas (`routes → services → repositories`), migrações SQL versionadas com runner próprio, autenticação com bcrypt + JWT em cookie `httpOnly`.
-* 🤖 **IA Local:** Pipelines 100% offline, sem API paga — Silero VAD, faster-whisper, Ollama, Piper.
-* 🔐 **Criptografia:** Rust com as crates Dalek (X25519, Ed25519), ChaCha20-Poly1305, onion routing e mix-networks.
-* 📐 **Algoritmos:** Dijkstra e K-caminhos mínimos (Yen) sobre grafos de dezenas de milhares de arestas, com benchmark reproduzível.
-* 📍 **Localização:** Florianópolis, SC — Brasil.
-
----
-
 ### 🗂️ Projetos Públicos
 
 | Projeto | O que é | Estado verificável |
