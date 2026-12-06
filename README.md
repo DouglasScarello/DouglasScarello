@@ -1,5 +1,5 @@
 <h1 align="center">Olá, eu sou o Douglas Scarello 👋</h1>
-<p align="center">Engenheiro de Software l</p>
+<p align="center">Engenheiro de Software</p>
 
 **💻 Linguagens**
 <p align="left">
